@@ -6,16 +6,15 @@ namespace PSuP_Exercise_Week1._9
     {
         static void Main(string[] args)
         {
-            Console.Write("First number: ");
-            int num1 = int.Parse(Console.ReadLine());
+            Console.Write("Expression to evaluate: ");
+            string[] expressions = Console.ReadLine().Split();
 
-            Console.Write("Second number: ");
-            int num2 = int.Parse(Console.ReadLine());
-
-            Console.Write("Operation: ");
-            string operation = Console.ReadLine();
+            int num1 = int.Parse(expressions[0]);
+            int num2 = int.Parse(expressions[2]);
+            string operation = expressions[1];
 
             double result;
+
             switch(operation)
             {
                 case "+":
@@ -42,8 +41,8 @@ namespace PSuP_Exercise_Week1._9
 
             }
 
-            string formatted = $"{num1} {operation} {num2} = {result}";
-            Console.WriteLine(formatted);
+            
+            Console.WriteLine("Result" + result);
 
 
         }
